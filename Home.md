@@ -6,5 +6,5 @@ Welcome to the 2D-Heat-Convection-by-FDM wiki!
 
 [**3 Work Flow of the Code**](https://github.com/ProgTools2017HeatGroup/2D-Heat-Convection-by-FDM/wiki/Work_Flow)
 
-[** Installation of the Code**](https://github.com/ProgTools2017HeatGroup/2D-Heat-Convection-by-FDM/wiki/Installation)
+[**4 Installation of the Code**](https://github.com/ProgTools2017HeatGroup/2D-Heat-Convection-by-FDM/wiki/Installation)
 
